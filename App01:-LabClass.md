@@ -22,8 +22,8 @@ Second test is to validate that every student will be updated with 20 credits:<b
 <br>
 Third test is to validate that already set name of a student can be changed:
 <ol>
-<li>Invoked the Student class`s method changeName with wrong name for a parameter.</li>
-<li>Invoked the Student class`s method changeName with correct name for a parameter.</li>
+<li>Invoked the Student class`s method changeName with a wrong name for a parameter.</li>
+<li>Invoked the Student class`s method changeName with a correct name for a parameter.</li>
 </ol>
 <br>
 To validate the last three tests is invoked LabClass class`s method printList.
