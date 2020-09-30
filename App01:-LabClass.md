@@ -26,4 +26,6 @@ Third test is to validate that already set name of a student can be changed:
 <li>Invoke the Student class`s method changeName with correct name for a parameter.</li>
 </ol>
 <br>
+To validate last three tests is invoked LabClass class`s method printList.
+<br>
 <strong>Features</strong>
