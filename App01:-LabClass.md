@@ -5,7 +5,7 @@
 <br>
 The LabClass<br>
 <br>
-<strong>Tesing</strong><br>
+<strong>Testing</strong><br>
 <br>
 First test is for enrolling 3 new students at lab class:<br>
 <ol>
