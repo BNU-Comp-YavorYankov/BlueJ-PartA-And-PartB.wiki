@@ -10,7 +10,7 @@ The LabClass<br>
 First test is for enrolling 3 new students at lab class:<br>
 <ol>
 <li>Created a new instance of LabClass class with name co452Lab.</li>
-<li>Created 3 new instances of a Student class with names of their corresponding one given as a first parameter. <br>Example: var yavor = new Student("Yavor Yankov", "12345678");</li>
+<li>Created 3 new instances of a Student class with variables` names of their corresponding one given as a first parameter. <br>Example: var yavor = new Student("Yavor Yankov", "12345678");</li>
 <li>Invoked 3 times the LabClass class`s method enrolStudent, as every invoke is passed one of the previously created students objects.</li>
 </ol>
 <br>
