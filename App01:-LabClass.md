@@ -3,7 +3,8 @@
 <br>
 <strong>Description</strong><br>
 <br>
-The LabClass<br>
+The LabClass represents a simple student admission system. It stores time, room, instructor and enrolled students for a given class. Every student keep information about its full name and student id, as well as the course which is following and credits assigned to it.
+<br>
 <br>
 <strong>Testing</strong><br>
 <br>
@@ -28,4 +29,5 @@ Third test is to validate that already set name of a student can be changed:
 <br>
 To validate the last three tests is invoked LabClass class`s method printList.
 <br>
-<strong>Features</strong>
+<strong>Features</strong><br>
+<br>
