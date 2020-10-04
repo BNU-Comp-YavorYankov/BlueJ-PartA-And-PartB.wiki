@@ -30,6 +30,15 @@ Third test is to validate that already set name of a student can be changed:
 <br>
 To validate the last three tests is invoked LabClass class`s method printList.<br>
 <br>
+<br>
+Course test is to validate that can be created a new course and added to a student. Also, print on the terminal the student with added course and a student with non added course:
+<ol>
+<li>Created a new object of type Course with code number and title for parameters.</li>
+<li>Created two new objects of type Student with full name and student id for parameters.</li>
+<li>The first student object invoke its method addCourse with the created course instance from the first point.
+<li>The two student objects invoke their methods print to validate that the first one is added the course and the second one no.</li>
+</ol>
+<br>
 <hr/>
 <strong>Features</strong><br>
 <br>
