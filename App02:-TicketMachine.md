@@ -12,3 +12,13 @@ The TicketMachine represents a ticket machine that issues flat-fare tickets. The
 <br>
 <strong><i>Ticket model</i></strong>:
 It keeps data for destination, price and date of purchase.
+<br>
+<strong><i>Available tickets</i></strong>:
+Print all available tickets on the Terminal.
+<br>
+<strong><i>Select ticket</i></strong>:
+The customer can select a ticket as provide code number of it or the name of the destination.
+<br>
+<strong><i>Select ticket</i></strong>:
+The customer can select a ticket as provide code number of it or the name of the destination.
+
