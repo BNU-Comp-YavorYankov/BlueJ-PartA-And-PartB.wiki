@@ -29,6 +29,7 @@ The customer should insert a coin into the ticket machine. If a ticket has not b
 <br>
 <hr/>
 <strong><h3>Testing</h3></strong>
+
 <strong>1. Print all available tickets:</strong>
 
 <strong>2. Select tickets to 3 different destinations</strong>
