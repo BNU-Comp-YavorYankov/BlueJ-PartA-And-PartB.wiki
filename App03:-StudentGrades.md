@@ -1,32 +1,42 @@
-<strong>App02: TicketMachine</strong>
+<strong>App03: StudentGrades</strong>
 <hr/>
 <br>
 <strong><h3>Description</h3></strong><br>
 <br>
-The TicketMachine represents a ticket machine that issues flat-fare tickets. The customer can choose between different destinations. The ticket's price is determined by the destination. For any purchases, the user must insert coins into the machine as every time the ticket machine will display the total balance. If the amount of money is enough to be purchased the selected ticket, the machine prints it and returns change to the customer if there is so.
+The applications is used to calculate the final mark and grade for a student who has completed four modules as part of their course. In this first version of the App you can assume that their will only ever be four modules, and no final grade can calculated unless the student has completed four modules. Each module completed gains the student 15 credits towards completing their course.
 <br>
 <br>
 <hr/>
 <strong><h3>Features</h3></strong><br>
 <br>
-<strong><i>Ticket model</i></strong>:
-It keeps data for destination, price and date of purchase.
+<strong><i>Student model</i></strong>:
+It keeps data for student id, full name, credits and enrolled course.
 <br>
-<strong><i>Destination enum</i></strong>:
-Keeps data on possible destinations and their prices.
+<strong><i>Course model</i></strong>:
+It keeps data for title, code number, course`s modules and a final grade after completion of all modules.
 <br>
-<strong><i>Coin enum</i></strong>:
-Keeps data on possible coins and their values which can be inserted into the ticket machine.
+<strong><i>Module model</i></strong>:
+It keeps data for title, code number, mark in percentage.
 <br>
-<strong><i>Available tickets</i></strong>:
-Print all available tickets at the Terminal.
+<strong><i>Enroll student</i></strong>:
+A student can be enrolled for a particular course.
 <br>
-<strong><i>Select ticket</i></strong>:
-The user can select a ticket by typing its code number or the name of the destination. If the code number or destination name is not found, a message will be shown.
+<strong><i>Module mark</i></strong>:
+A mark in percentage can be awarded to a module after completion. The mark must be more than 39 percent, to be completed a module.
 <br>
-<strong><i>Insert coin</i></strong>:
-The customer should insert a coin into the ticket machine. If a ticket has not been selected the machine will show a message for that. Otherwise, it will show the inserted amount, current balance and how much is required to purchase the selected ticket.
+<strong><i>A course must contain 4 modules</i></strong>:
 <br>
+<strong><i>Module details can be printed</i></strong>:
+<br>
+<strong><i>Four modules can be added to a course</i></strong>:
+<br>
+<strong><i>The details of the course and its modules can be printed</i></strong>:
+<br>
+<strong><i>A final grade can be calculated for a course consisting of 4 modules</i></strong>:
+<br>
+<strong><i>The final grade and the marks for the modules can be printed out for a student</i></strong>:
+<br>
+
 <hr/>
 <strong><h3>Testing</h3></strong>
 
