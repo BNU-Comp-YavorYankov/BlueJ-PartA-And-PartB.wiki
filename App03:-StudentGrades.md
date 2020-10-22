@@ -40,14 +40,19 @@ A mark in percentage can be awarded to a module after completion. The mark must 
 <hr/>
 <strong><h3>Testing</h3></strong>
 
-<strong>1. Print all available tickets:</strong>
+<strong>1. Create a new student 'john'</strong>
 
-<strong>2. Select tickets to 3 different destinations</strong>
+<strong>2. Create a new course 'softwareEngineeringCourse'</strong>
 
-<strong>2.1. Select ticket with wrong name</strong>
+<strong>3. Enroll 'john' for 'softwareEngineeringCourse'</strong>
 
-<strong>3. Insert coins to purchase a ticket</strong> 
+<strong>4. Create 4 new modules 'computerArchitectureModule', 'programmingConceptsModule', 'digitalTechnologiesModule', 'webDevelopmentModule'</strong> 
 
-<strong>4. Print the selected tickets</strong>
+<strong>5. Add all modules from the 4th test to 'softwareEngineeringCourse' course</strong>
+<strong>5.1. Add one more module to validate that cannot be more than 4 modules added in a course</strong>
 
-<strong>5. Refund the outstanding balance</strong>
+<strong>6. Print the course details when all of the modules are not completed</strong>
+
+<strong>7. Complete all modules as pass more than 39 percent mark each and print the final grade of this course</strong>
+
+<strong>8. Fail module as pass less than 39 percent mark</strong>
