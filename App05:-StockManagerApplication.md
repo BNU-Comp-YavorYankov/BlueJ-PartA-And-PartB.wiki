@@ -15,12 +15,11 @@ The InputReader class is there to assist simple user input in the terminal windo
 ## Requirements
 ### Feature Stage 1 - User Output
 The application is a standard Java Application with a Program class and a main() method which can be used without creating a Program object. The main() method in the Program class creates a StockApp which prints out a simple heading with the name of the application and the author name. It looks like what is shown below
-<br>
-{Application_Heading------------------------------------------------------------------------------------------------}
+![](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/blob/master/app05-stockManagerApplication/images/Application_Heading.png?raw=true)
+
 Most methods accessed by the user include good, clear messages to the user, and any method prints out messages to the user that cover most of the simple mistakes a user could make.
 ### Features Stage 2 - User Menu
-The first feature that is required by the user is to be offered a menu of choices. The user will enter their choice as a word, and in the first instance the menu can just offer the following choices:-
-
+The first feature that is required by the user is to be offered a menu of choices. The user will enter their choice as a word, and in the first instance the menu can just offer the following choices:
 1. **Add** a new Product to stock list
 2. **Print** all the products in stock
 3. **Quit** the application
@@ -34,30 +33,32 @@ Once the basic menu is working then extend the menu to offer the following addit
 6. **Low Stock** print a list of products whose stock levels are low
 7. **Re-Stock** Re-stock all the low stock items up to a set minimum level
 8. **Quit** the application
+
 ## Program Design
 ### UML: Class Diagram
 {UML_image}
+
 ## Testing
 ### Black Box Testing
 | Test<br>No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 | :---: | --- | --- | :---: | --- | --- |
-| 01 | Add Product                    | id = 111,<br>Name = "Samsung Galaxy S10" | Product added
-| 02 | Add Product                    | id = 112,<br>Name = "Samsung Galaxy S20" | Product added
-| 03 | Add Product                    | id = 113,<br>Name = "Apple iPhone 11"    | Product added
-| 04 | Add Product                    | id = 114,<br>Name = "Apple iPhone 12"    | Product added
-| 05 | Add Product                    | id = 115,<br>Name = "Motorola G9 Plus"   | Product added
-| 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      |  | No messages
-| 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      |  | ok
-| 07 | Add Product<br>(blank name)    | id = 116,<br>Name = ""                   | Error Message      |  | 
-| 08 | Remove Product                 | id = 113                                 | Product<br>removed |  | 
-| 09 | Remove Product<br>(invalid ID) | id = 203                                 | Error Message      |  | 
-| 10 | Print All<br>Products          | Print Chosen                             | 4 products listed  |  | 
-| 11 | Deliver Product                | id = 112,<br>amount = 8                  | quantity = 8       |  | 
-| 12 | Deliver Product<br>(-ve amount)| id = 112,<br>amount = -4                 | Error Message      |  | 
-| 13 | Sell Product                   | id = 112,<br>amount = 2                  | quantity = 6
-| 14 | Sell Product<br>(> stock)      | id = 112,<br>amount = 10                 | quantity = 0
-| 15 | Sell Product<br>(-ve quantity) | id = 112,<br>amount = -2                 | Error Message 
-| 16 | Search Product	              | name = "Samsung"	                 | 1 Product Listed		
-| 17 | Low Stock	              | amount = 2	                         | 3 Products<br>Listed
+| 01 | Add Product                    | id = 111,<br>Name = "Samsung Galaxy S10" | Product added | 111: Samsung Galaxy S10 stock level: 0<br>has been added on stock.
+| 02 | Add Product                    | id = 112,<br>Name = "Samsung Galaxy S20" | Product added | 112: Samsung Galaxy S20 stock level: 0<br>has been added on stock.
+| 03 | Add Product                    | id = 113,<br>Name = "Apple iPhone 11"    | Product added | 113: Apple iPhone 11 stock level: 0<br>has been added on stock.
+| 04 | Add Product                    | id = 114,<br>Name = "Apple iPhone 12"    | Product added | 114: Apple iPhone 12 stock level: 0<br>has been added on stock.
+| 05 | Add Product                    | id = 115,<br>Name = "Motorola G9 Plus"   | Product added | 115: Motorola G9 Plus stock level: 0<br>has been added on stock.
+| 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      | 103: New Product stock level: 0<br>has been added on stock. | No messages
+| 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      | Id 103 is duplicate,<br>please provide different id! | ok
+| 07 | Add Product<br>(blank name)    | id = 116,<br>Name = ""                   | Error Message      | [Issue #9](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/issues/9) | 
+| 08 | Remove Product                 | id = 113                                 | Product<br>removed | 113: Apple iPhone 11 stock level: 0<br>has been deleted from stock list! | 
+| 09 | Remove Product<br>(invalid ID) | id = 203                                 | Error Message      | Product with id: 203 cannot be found! | 
+| 10 | Print All<br>Products          | Print Chosen                             | 4 products listed  | 111: Samsung Galaxy S10 stock level: 0<br>112: Samsung Galaxy S20 stock level: 0<br>114: Apple iPhone 12 stock level: 0<br>115: Motorola G9 Plus stock level: 0<br>103: New Product stock level: 0 | The last listed product<br>has been added from test No 6
+| 11 | Deliver Product                | id = 112,<br>amount = 8                  | quantity = 8       | 8 Samsung Galaxy S20 has been restocked! | 
+| 12 | Deliver Product<br>(-ve amount)| id = 112,<br>amount = -4                 | Error Message      | Attempt to restock Samsung Galaxy S20<br>with a non-positive amount: -4 | 
+| 13 | Sell Product                   | id = 112,<br>amount = 2                  | quantity = 6 | 2 Samsung Galaxy S20 has been sold!<br>112: Samsung Galaxy S20 stock level: 6
+| 14 | Sell Product<br>(> stock)      | id = 112,<br>amount = 10                 | quantity = 0 | The requested amount of products is <br>more than the available quantity!<br>112: Samsung Galaxy S20 stock level: 6
+| 15 | Sell Product<br>(-ve quantity) | id = 112,<br>amount = -2                 | Error Message | Amount cannot be less than zero!<br>112: Samsung Galaxy S20 stock level: 6
+| 16 | Search Product	              | name = "Samsung"	                 | 1 Product Listed | 111: Samsung Galaxy S10 stock level: 0<br>112: Samsung Galaxy S20 stock level: 6 | There are two products<br>which contain 'Samsung' in their names.<br>They are added at tests No 1 and 2.<br>Up to this test there were no commands invoked<br>which affected those two products.	
+| 17 | Low Stock	              | amount = 2	                         | 3 Products<br>Listed | 111: Samsung Galaxy S10 stock level: 0<br>114: Apple iPhone 12 stock level: 0<br>115: Motorola G9 Plus stock level: 0<br>103: New Product stock level: 0 | The last listed product was added at test No 6<br>and no other action has taken to affect it.
 
 {Links to tests files} <br> !!! They must be separated in two files: range 1-7 and 8-17
