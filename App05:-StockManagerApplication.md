@@ -61,4 +61,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 16 | Search Product	              | name = "Samsung"	                 | 1 Product Listed | 111: Samsung Galaxy S10 stock level: 0<br>112: Samsung Galaxy S20 stock level: 6 | There are two products<br>which contain 'Samsung' in their names.<br>They are added at tests No 1 and 2.<br>Up to this test there were no commands invoked<br>which affected those two products.	
 | 17 | Low Stock	              | amount = 2	                         | 3 Products<br>Listed | 111: Samsung Galaxy S10 stock level: 0<br>114: Apple iPhone 12 stock level: 0<br>115: Motorola G9 Plus stock level: 0<br>103: New Product stock level: 0 | The last listed product was added at test No 6<br>and no other action has taken to affect it.
 
-{Links to tests files} <br> !!! They must be separated in two files: range 1-7 and 8-17
+### Tests Files
+[Tests 1 to 7.txt](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/blob/master/app05-stockManagerApplication/StockManagerApplication.tests/tests_1_to_7.txt)
+
+[Tests 8 to 17.txt](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/blob/master/app05-stockManagerApplication/StockManagerApplication.tests/tests_8_to_17.txt)
