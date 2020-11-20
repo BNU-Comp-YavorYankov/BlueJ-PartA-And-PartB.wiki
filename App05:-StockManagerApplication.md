@@ -39,6 +39,25 @@ Once the basic menu is working then extend the menu to offer the following addit
 {UML_image}
 ## Testing
 ### Black Box Testing
-| Test 
-No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-| --- | --- | --- | --- | --- | --- |
+| Test<br>No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+| :---: | --- | --- | :---: | --- | --- |
+| 01 | Add Product                    | id = 111,<br>Name = "Samsung Galaxy S10" | Product added
+| 02 | Add Product                    | id = 112,<br>Name = "Samsung Galaxy S20" | Product added
+| 03 | Add Product                    | id = 113,<br>Name = "Apple iPhone 11"    | Product added
+| 04 | Add Product                    | id = 114,<br>Name = "Apple iPhone 12"    | Product added
+| 05 | Add Product                    | id = 115,<br>Name = "Motorola G9 Plus"   | Product added
+| 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      |  | No messages
+| 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      |  | ok
+| 07 | Add Product<br>(blank name)    | id = 116,<br>Name = ""                   | Error Message      |  | 
+| 08 | Remove Product                 | id = 113                                 | Product<br>removed |  | 
+| 09 | Remove Product<br>(invalid ID) | id = 203                                 | Error Message      |  | 
+| 10 | Print All<br>Products          | Print Chosen                             | 4 products listed  |  | 
+| 11 | Deliver Product                | id = 112,<br>amount = 8                  | quantity = 8       |  | 
+| 12 | Deliver Product<br>(-ve amount)| id = 112,<br>amount = -4                 | Error Message      |  | 
+| 13 | Sell Product                   | id = 112,<br>amount = 2                  | quantity = 6
+| 14 | Sell Product<br>(> stock)      | id = 112,<br>amount = 10                 | quantity = 0
+| 15 | Sell Product<br>(-ve quantity) | id = 112,<br>amount = -2                 | Error Message 
+| 16 | Search Product	              | name = "Samsung"	                 | 1 Product Listed		
+| 17 | Low Stock	              | amount = 2	                         | 3 Products<br>Listed
+
+{Links to tests files} <br> !!! They must be separated in two files: range 1-7 and 8-17
