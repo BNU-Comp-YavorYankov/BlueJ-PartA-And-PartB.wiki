@@ -49,7 +49,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 05 | Add Product                    | id = 115,<br>Name = "Motorola G9 Plus"   | Product added | 115: Motorola G9 Plus stock level: 0<br>has been added on stock.
 | 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      | 103: New Product stock level: 0<br>has been added on stock. | No messages
 | 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      | Id 103 is duplicate,<br>please provide different id! | ok
-| 07 | Add Product<br>(blank name)    | id = 116,<br>Name = ""                   | Error Message      | [Issue #9](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/issues/9) | 
+| 07 | Add Product<br>(blank name)    | id = 116,<br>Name = ""                   | Error Message      | Product name cannot be empty! | 
 | 08 | Remove Product                 | id = 113                                 | Product<br>removed | 113: Apple iPhone 11 stock level: 0<br>has been deleted from stock list! | 
 | 09 | Remove Product<br>(invalid ID) | id = 203                                 | Error Message      | Product with id: 203 cannot be found! | 
 | 10 | Print All<br>Products          | Print Chosen                             | 4 products listed  | 111: Samsung Galaxy S10 stock level: 0<br>112: Samsung Galaxy S20 stock level: 0<br>114: Apple iPhone 12 stock level: 0<br>115: Motorola G9 Plus stock level: 0<br>103: New Product stock level: 0 | The last listed product was added at test No 6<br>and no other action has taken to affect it.
