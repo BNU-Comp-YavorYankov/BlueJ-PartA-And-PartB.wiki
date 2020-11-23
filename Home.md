@@ -1,7 +1,3 @@
-Welcome to the BlueJ-PartA and PartB programs wiki!
-
-***
-
 # Part A
 [App01: LabClass](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/wiki/App01:-LabClass)
 <br>
