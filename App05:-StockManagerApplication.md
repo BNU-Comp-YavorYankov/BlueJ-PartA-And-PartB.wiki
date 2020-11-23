@@ -47,8 +47,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 03 | Add Product                    | id = 113,<br>Name = "Apple iPhone 11"    | Product added | 113: Apple iPhone 11 stock level: 0<br>has been added on stock.
 | 04 | Add Product                    | id = 114,<br>Name = "Apple iPhone 12"    | Product added | 114: Apple iPhone 12 stock level: 0<br>has been added on stock.
 | 05 | Add Product                    | id = 115,<br>Name = "Motorola G9 Plus"   | Product added | 115: Motorola G9 Plus stock level: 0<br>has been added on stock.
-| 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      | 103: New Product stock level: 0<br>has been added on stock. | No messages
-| 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      | Id 103 is duplicate,<br>please provide different id! | ok
+| 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      | Id 103 is duplicate,<br>please provide different id! |
 | 07 | Add Product<br>(blank name)    | id = 116,<br>Name = ""                   | Error Message      | Product name cannot be empty! | 
 | 08 | Remove Product                 | id = 113                                 | Product<br>removed | 113: Apple iPhone 11 stock level: 0<br>has been deleted from stock list! | 
 | 09 | Remove Product<br>(invalid ID) | id = 203                                 | Error Message      | Product with id: 203 cannot be found! | 
