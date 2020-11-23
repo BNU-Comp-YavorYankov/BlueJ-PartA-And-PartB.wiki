@@ -1,3 +1,4 @@
+This repository consist programs for CO452: Programming Concepts module part of the Software Engineering course at Buckinghamshire New University.
 # Part A
 [App01: LabClass](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/wiki/App01:-LabClass)
 <br>
