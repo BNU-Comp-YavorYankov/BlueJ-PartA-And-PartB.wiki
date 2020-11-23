@@ -9,4 +9,4 @@ This repository consist programs for CO452: Programming Concepts module part of 
 [App04: ProductStockControl](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/wiki/App04:-ProductStockControl)
 <br>
 # Part B
-[App05: StockManagerApplication](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/wiki/App05:-StockManagerApplication)
+[App05: ProductStockApplication](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/wiki/App05:-ProductStockApplication)
