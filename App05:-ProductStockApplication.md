@@ -36,8 +36,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 ## Program Design
 ### UML: Class Diagram
-{UML_image}
-
+[![UML diagram](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app05-stockManagerApplication/images/UML_Diagram.png)](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app05-stockManagerApplication/images/UML_Diagram.png)
 ## Testing
 ### Black Box Testing
 | Test<br>No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
