@@ -63,3 +63,10 @@ Once the basic menu is working then extend the menu to offer the following addit
 [Tests 1 to 7.txt](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/blob/master/app05-stockManagerApplication/StockManagerApplication.tests/tests_1_to_7.txt)
 
 [Tests 8 to 17.txt](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA/blob/master/app05-stockManagerApplication/StockManagerApplication.tests/tests_8_to_17.txt)
+
+## Evaluation
+* Command Design Pattern which improves the code quality and readability
+* Products to be stored in a database or file such as XML or Json
+* Register/Login functionality
+* Product model to keep info for delivery date
+* Backup of the sold products for later analysis or revision
