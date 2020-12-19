@@ -10,3 +10,5 @@ This repository consist programs for CO452: Programming Concepts module part of 
 <br>
 # Part B
 [App05: ProductStockApplication](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/wiki/App05:-ProductStockApplication)
+<br>
+[App06: ZuulGame](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/wiki/App06:-Zuul-Game)
