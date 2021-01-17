@@ -24,23 +24,26 @@ The game prototype must include the following new features:
 ## Black Box Testing
 | Test<br>No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 | :---: | --- | --- | :---: | --- | --- |
-| 01 | Valid name                     | yavor | welcome msg. | Great yavor, let`s your journey begin now...
-| 02 | Invalid name                   | hi | error msg. | Player name cannot be less than 3 symbols!
-| 03 | South from Lab                 | go south | no exit | There is no door!
-| 04 | West from Theatre              | go west | new location description | 
-| 05 | Add Product                    | id = 115,<br>Name = "Motorola G9 Plus"   | Product added | 115: Motorola G9 Plus stock level: 0<br>has been added on stock.
-| 06 | Add Product<br>(duplicate ID)  | id = 103,<br>Name = "New Product"        | Error Message      | Id 103 is duplicate,<br>please provide different id! |
-| 07 | Add Product<br>(blank name)    | id = 116,<br>Name = ""                   | Error Message      | Product name cannot be empty! | 
-| 08 | Remove Product                 | id = 113                                 | Product<br>removed | 113: Apple iPhone 11 stock level: 0<br>has been deleted from stock list! | 
-| 09 | Remove Product<br>(invalid ID) | id = 203                                 | Error Message      | Product with id: 203 cannot be found! | 
-| 10 | Print All<br>Products          | Print Chosen                             | 4 products listed  | 111: Samsung Galaxy S10 stock level: 0<br>112: Samsung Galaxy S20 stock level: 0<br>114: Apple iPhone 12 stock level: 0<br>115: Motorola G9 Plus stock level: 0<br>103: New Product stock level: 0 | The last listed product was added at test No 6<br>and no other action has taken to affect it.
-| 11 | Deliver Product                | id = 112,<br>amount = 8                  | quantity = 8       | 8 Samsung Galaxy S20 has been restocked! | 
-| 12 | Deliver Product<br>(-ve amount)| id = 112,<br>amount = -4                 | Error Message      | Attempt to restock Samsung Galaxy S20<br>with a non-positive amount: -4 | 
-| 13 | Sell Product                   | id = 112,<br>amount = 2                  | quantity = 6 | 2 Samsung Galaxy S20 has been sold!<br>112: Samsung Galaxy S20 stock level: 6
-| 14 | Sell Product<br>(> stock)      | id = 112,<br>amount = 10                 | quantity = 0 | The requested amount of products is <br>more than the available quantity!<br>112: Samsung Galaxy S20 stock level: 6
-| 15 | Sell Product<br>(-ve quantity) | id = 112,<br>amount = -2                 | Error Message | Amount cannot be less than zero!<br>112: Samsung Galaxy S20 stock level: 6
-| 16 | Search Product	              | name = "Samsung"	                 | 1 Product Listed | 111: Samsung Galaxy S10 stock level: 0<br>112: Samsung Galaxy S20 stock level: 6 | There are two products<br>which contain 'Samsung' in their names.<br>They are added at tests No 1 and 2.<br>Up to this test there were no commands invoked<br>which affected those two products.	
-| 17 | Low Stock	              | amount = 2	                         | 3 Products<br>Listed | 111: Samsung Galaxy S10 stock level: 0<br>114: Apple iPhone 12 stock level: 0<br>115: Motorola G9 Plus stock level: 0<br>103: New Product stock level: 0 | The last listed product was added at test No 6<br>and no other action has taken to affect it.
+| 01 | Valid name                          | yavor | welcome msg. | Great yavor, let`s your journey begin now...
+| 02 | Invalid name                        | hi | error msg. | Player name cannot be less than 3 symbols!
+| 03 | South from Lab                      | go south | no exit | There is no door!
+| 04 | West from Theatre                   | go west | new location description | [test 4 actual result](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/wiki/App06:-Black-Box-testing:-actual-results)
+| 05 | Wrong direction                     | go home | go where? | go where?
+| 06 | Wrong command                       | wrong command | error msg. | I don't know what you mean...
+| 07 | Help command                        | help | print out all possible command | [test 7 actual result](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/wiki/App06%3A-Black-Box-testing%3A-actual-results)
+| 08 | Stat command                        | stat | print out player stat | [test 8 actual result](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/wiki/App06:-Black-Box-testing:-actual-results)
+| 09 | Map command                         | map | print out the game map | [test 9 actual result](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/wiki/App06:-Black-Box-testing:-actual-results)
+| 10 | Pick command                        | pick hex-dagger | info msg. | Your weapon hex-dagger has been equipped...<br>yavor, your attack points are 7 <br>score: 2<br>
+| 11 | Replace one of two equipped daggers | pick bronze-dagger &<br> hex-dagger | info msg. | [test 11 actual result](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/wiki/App06:-Black-Box-testing:-actual-results)
+| 12 | Equip sword while there equipped daggers | pick gold-sword | info msg. | gold-sword was equipped...<br>yavor, your attack points are 18<br>score: 15
+| 13 | Equip shield                        | pick shield |  | rusty-shield was equipped...<br>Your max health capacity is 110<br>score: 16
+| 14 | Pick apple | pick apple | info msg. | yavor your health is full.<br>yavor your energy levels has been increased with 25%.<br>Now you have 65% energy.
+| 15 | Pick energy potion | pick energy-potion | info msg. | yavor your energy levels are full.<br>score: 19
+| 16 | Pick invalid item | pick axe | error msg. | yavor, the item you are trying to pick cannot be found!
+| 17 | Pick item in empty location | pick | warning msg. | There are no more items in this location
+| 18 | Invalid attack command | attack | error msg. | There is no monsters in this location! 
+| 19 | Attack the game boss | attack | fight result | [test 19 actual result](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/wiki/App06:-Black-Box-testing:-actual-results)
+| 20 | Quit command | quit | info msg. | Are you sure you want to quit the game? Y/N> y<br>Thank you for playing.  Good bye.
 
 ## Game Walkthroughs
 
