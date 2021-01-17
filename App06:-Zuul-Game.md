@@ -2,7 +2,7 @@
 ***
 
 ## Description
-Zuul Game is based on the classic console based game Colossal Cave Adventure by Will Crowther (1975). The main goal of the game is to defeat the Zuul boss. The game has 8 locations where it has different items. These items increase the player\`s attack points, energy and health. Some of the items can be stacked and the player is able to carry up to two at once for example daggers. Each time when the player change location its energy levels goes down. If the energy is below 0 every other turn will decrease the player health and if the health is 0 the player dies. Also, each action such as picking an item or changing location increase the player\`s score. The player win the game as kill the Zuul boss in the dungeon.
+Zuul Game is based on the classic console based game Colossal Cave Adventure by Will Crowther (1975). The main goal of the game is to defeat the Zuul boss. The game has 8 locations where it has different items. These items increase the player\`s attack points, energy and health. There are two types of items consumable at the moment of picking and equipable. Some of the equipable items can be stacked and the player is able to carry up to two at once for example daggers. Each time the player changes location its energy levels go down. If the energy is below 0 every other turn will decrease the player\'s health and if the health is 0 the player dies. Also, each action such as picking an item or changing location increase the player\`s score. The player wins the game when he kills the Zuul boss in the dungeon.
 
 ## User Requirements
 
