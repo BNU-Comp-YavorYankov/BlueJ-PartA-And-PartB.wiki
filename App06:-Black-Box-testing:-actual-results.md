@@ -39,3 +39,11 @@ energy-potion increase your energy with 100 points.<br>
 Exits: east south north west<br>
 
 # Test 9
+![game map](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/game_map.png)
+
+# Test 11
+hex-dagger was replaced with bronze-dagger<br>
+yavor, your attack points are 17<br>
+score: 12<br>
+
+# Test
