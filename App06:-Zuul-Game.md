@@ -46,7 +46,14 @@ The game prototype must include the following new features:
 | 20 | Quit command | quit | info msg. | Are you sure you want to quit the game? Y/N> y<br>Thank you for playing.  Goodbye.
 
 ## Game Walkthroughs
-
+[1. Going into each of the rooms](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/tests/Going%20into%20each%20of%20the%20rooms.txt)<br>
+[2. Winning the game](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/tests/Winning%20the%20game.txt)<br>
+[3. Loosing the game](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/tests/Loosing%20the%20game.txt)<br>
+[4. Picking up and using each item](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/tests/Picking%20up%20and%20using%20each%20item.txt)<br>
+[5. Using each command word](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/tests/Using%20each%20command%20word.txt)<br>
+6. Updating player status and score:
+1. The player`s score is updated and printed out on the console each time he changes its location or picks up some item.
+2. The player`s stat is tested at test number 4.
 
 ## Programming Issues
 
