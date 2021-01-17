@@ -2,12 +2,12 @@
 ***
 
 ## Description
-
+Zuul Game is based on the classic console based game Colossal Cave Adventure by Will Crowther (1975). The main goal of the game is to defeat the Zuul boss. The game has 8 locations where it has different items. These items increase the player\`s attack points, energy and health. Some of the items can be stacked and the player is able to carry up to two at once for example daggers. Each time when the player change location its energy levels goes down. If the energy is below 0 every other turn will decrease the player health and if the health is 0 the player dies. Also, each action such as picking an item or changing location increase the player\`s score. The player win the game as kill the Zuul boss in the dungeon.
 
 ## User Requirements
 
 You have been tasked with creating a new small version of Zuul to use as proof of concept.
-For this purpose you game should contain a minimum of 8 rooms for individual programmers, 12 rooms for a team of two and 16 rooms for a team of 3.<br>
+For this purpose, your game should contain a minimum of 8 rooms for individual programmers, 12 rooms for a team of two and 16 rooms for a team of 3.<br>
 The game prototype must include the following new features:
 1. Add a Player object with energy and a score.
 2. A set of Items that the player can pick up and use (minimum of 3 individually, 5 teams of 2, 7 teams of 3)
@@ -43,7 +43,7 @@ The game prototype must include the following new features:
 | 17 | Pick item in empty location | pick | warning msg. | There are no more items in this location
 | 18 | Invalid attack command | attack | error msg. | There is no monsters in this location! 
 | 19 | Attack the game boss | attack | fight result | [test 19 actual result](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/wiki/App06:-Black-Box-testing:-actual-results)
-| 20 | Quit command | quit | info msg. | Are you sure you want to quit the game? Y/N> y<br>Thank you for playing.  Good bye.
+| 20 | Quit command | quit | info msg. | Are you sure you want to quit the game? Y/N> y<br>Thank you for playing.  Goodbye.
 
 ## Game Walkthroughs
 
@@ -60,3 +60,13 @@ The game prototype must include the following new features:
 <br>
 
 ## Application Evaluation
+1. Save / Load the game: <br>
+    User`s progress will be kept in a JSON or XML file. Each time the game is started will ask the player to load the file. Once the player loads the file the game will continue from there where he left the game last time.
+2. Database: <br>
+    All components of the game will be stored in a database. The tables might be Player, Item, Location, Monster and mapping table for inventory between the player and item models. Each time the game start will retrieve and load the stored information. In this scenario, it will not necessary to have the first improvement as everything will happen automatically behind the scenes.
+3. Levels: <br>
+    The player can level up as gain experience from fights on the arena with monsters. Also, the experience will be given after completion of different stages and battles with other players.
+4. Stages: <br>
+    Stages are special locations with monsters stronger than normal. After winning a fight against any monster it will appear a treasure with special items. These items cannot be found in normal locations.
+5. Multiplayer: <br>
+    Multiplayer will allow players to play together. They can go pass stages and measure their powers in arena battles.
