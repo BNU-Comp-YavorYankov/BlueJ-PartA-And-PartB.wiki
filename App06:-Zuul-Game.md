@@ -17,7 +17,15 @@ The game prototype must include the following new features:
 
 ## UML Use Case Diagram
 
+[![first use case diagram](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/first%20use%20case%20diagram.png)](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/first%20use%20case%20diagram.png)
 
+[![second use case diagram](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/second%20use%20case%20diagram.png)](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/second%20use%20case%20diagram.png)
+
+[![third use case diagram](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/third%20use%20case%20diagram.png)](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/third%20use%20case%20diagram.png)
+
+[![fourth use case diagram](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/fourth%20use%20case%20diagram.png)](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/fourth%20use%20case%20diagram.png)
+
+[![fifth use case diagram](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/fifth%20use%20case%20diagram.png)](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/fifth%20use%20case%20diagram.png)
 ## UML Class Diagram
 
 ### full screen
