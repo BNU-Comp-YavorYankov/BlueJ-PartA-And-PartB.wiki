@@ -32,7 +32,7 @@ The game prototype must include the following new features:
 [![fullscreen diagram](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/full_screen_uml.png)](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/full_screen_uml.png)
 ### top part
 [![top part diagram](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/top_part_uml.png)](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/top_part_uml.png)
-### top part
+### bottom part
 [![bottom part diagram](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/bottom_part_uml.png)](https://github.com/BNU-Comp-YavorYankov/BlueJ-PartA-And-PartB/blob/master/app06-zuulGame/images/bottom_part_uml.png)
 
 ## Black Box Testing
